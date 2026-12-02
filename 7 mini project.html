@@ -1,0 +1,343 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HealthCare Plus Hospital</title>
+
+    <style>
+        html {
+            scroll-behavior: smooth;
+        }
+
+        @media (max-width: 700px) {
+            .navbar {
+                flex-direction: column;
+            }
+
+            .nav-links {
+                justify-content: center;
+            }
+
+            .cards {
+                grid-template-columns: repeat(2, 1fr) !important;
+            }
+
+            .about {
+                flex-direction: column;
+            }
+
+            .hero h1 {
+                font-size: 32px !important;
+            }
+        }
+
+        @media (max-width: 450px) {
+            .cards {
+                grid-template-columns: 1fr !important;
+            }
+        }
+    </style>
+</head>
+
+<body style="margin:0; font-family:Arial,sans-serif; color:#333; line-height:1.6;">
+
+<!-- NAVIGATION BAR -->
+<header style="background:#087f8c; padding:15px 5%; position:sticky; top:0; z-index:10;">
+
+    <nav class="navbar" style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap;">
+
+        <h2 style="color:white; margin:5px;">✚ HealthCare Plus</h2>
+
+        <div class="nav-links" style="display:flex; gap:18px; flex-wrap:wrap;">
+            <a href="#home" style="color:white; text-decoration:none;">Home</a>
+            <a href="#about" style="color:white; text-decoration:none;">About</a>
+            <a href="#services" style="color:white; text-decoration:none;">Services</a>
+            <a href="#doctors" style="color:white; text-decoration:none;">Doctors</a>
+            <a href="#appointment" style="color:white; text-decoration:none;">Appointment</a>
+            <a href="#contact" style="color:white; text-decoration:none;">Contact</a>
+        </div>
+
+    </nav>
+</header>
+
+<!-- HOME SECTION -->
+<section id="home" class="hero"
+style="background:linear-gradient(rgba(0,60,70,0.7),rgba(0,60,70,0.7)),url('https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?w=1400') center/cover; min-height:420px; display:flex; align-items:center; padding:50px 8%;">
+
+    <div style="color:white; max-width:650px;">
+        <h1 style="font-size:45px; margin-bottom:15px;">
+            Your Health, Our Priority
+        </h1>
+
+        <p style="font-size:18px;">
+            Welcome to HealthCare Plus Hospital.
+            We provide quality healthcare services with
+            experienced doctors and modern facilities.
+        </p>
+
+        <a href="#appointment"
+        style="display:inline-block; background:#08a6a6; color:white; padding:12px 25px; text-decoration:none; border-radius:5px;">
+            Book an Appointment
+        </a>
+    </div>
+
+</section>
+
+<!-- ABOUT SECTION -->
+<section id="about" style="padding:55px 8%; text-align:center;">
+
+    <h2 style="color:#087f8c; font-size:30px;">
+        About Our Hospital
+    </h2>
+
+    <div class="about" style="display:flex; gap:30px; align-items:center; text-align:left; flex-wrap:wrap;">
+
+        <div style="flex:1; min-width:250px;">
+            <h3>Providing Better Healthcare</h3>
+
+            <p>
+                HealthCare Plus Hospital is a fictional healthcare
+                organization created for educational purposes.
+                Our goal is to provide quality medical information
+                and patient-friendly healthcare services.
+            </p>
+
+            <p>
+                We focus on patient care, professional medical
+                services, modern facilities and a comfortable
+                environment for visitors.
+            </p>
+        </div>
+
+        <div style="flex:1; min-width:250px; background:#d9f3f1; padding:25px; border-left:5px solid #087f8c; border-radius:8px;">
+            <h3 style="color:#087f8c;">Our Mission</h3>
+            <p>To provide accessible, reliable and patient-focused healthcare services.</p>
+
+            <h3 style="color:#087f8c;">Our Vision</h3>
+            <p>To build a healthier community through quality healthcare and awareness.</p>
+        </div>
+
+    </div>
+</section>
+
+<!-- SERVICES SECTION -->
+<section id="services" style="padding:55px 8%; text-align:center; background:#effafa;">
+
+    <h2 style="color:#087f8c; font-size:30px;">
+        Our Medical Services
+    </h2>
+
+    <p>We provide a range of general healthcare services.</p>
+
+    <div class="cards" style="display:grid; grid-template-columns:repeat(4,1fr); gap:20px; margin-top:30px;">
+
+        <div style="background:white; padding:25px; border-radius:10px; box-shadow:0 3px 10px #ccc;">
+            <h1>🩺</h1>
+            <h3 style="color:#087f8c;">General Checkup</h3>
+            <p>Routine health checkups and general consultations.</p>
+        </div>
+
+        <div style="background:white; padding:25px; border-radius:10px; box-shadow:0 3px 10px #ccc;">
+            <h1>🧪</h1>
+            <h3 style="color:#087f8c;">Laboratory</h3>
+            <p>General diagnostic and laboratory testing services.</p>
+        </div>
+
+        <div style="background:white; padding:25px; border-radius:10px; box-shadow:0 3px 10px #ccc;">
+            <h1>🚑</h1>
+            <h3 style="color:#087f8c;">Emergency Care</h3>
+            <p>Emergency assistance and urgent medical evaluation.</p>
+        </div>
+
+        <div style="background:white; padding:25px; border-radius:10px; box-shadow:0 3px 10px #ccc;">
+            <h1>💊</h1>
+            <h3 style="color:#087f8c;">Pharmacy</h3>
+            <p>Pharmacy information and prescribed medicine services.</p>
+        </div>
+
+    </div>
+</section>
+
+<!-- DEPARTMENTS SECTION -->
+<section style="padding:55px 8%; text-align:center;">
+
+    <h2 style="color:#087f8c; font-size:30px;">
+        Our Departments
+    </h2>
+
+    <div class="cards" style="display:grid; grid-template-columns:repeat(4,1fr); gap:20px; margin-top:30px;">
+
+        <div style="background:#dff5f3; padding:20px; border-radius:8px;">
+            <h3>❤️ Cardiology</h3>
+            <p>Heart and cardiovascular health consultations.</p>
+        </div>
+
+        <div style="background:#dff5f3; padding:20px; border-radius:8px;">
+            <h3>🦷 Dentistry</h3>
+            <p>Dental checkups and oral health care.</p>
+        </div>
+
+        <div style="background:#dff5f3; padding:20px; border-radius:8px;">
+            <h3>👶 Pediatrics</h3>
+            <p>Healthcare services for infants and children.</p>
+        </div>
+
+        <div style="background:#dff5f3; padding:20px; border-radius:8px;">
+            <h3>🧴 Dermatology</h3>
+            <p>Consultations related to skin, hair and nails.</p>
+        </div>
+
+    </div>
+</section>
+
+<!-- DOCTORS SECTION -->
+<section id="doctors" style="padding:55px 8%; text-align:center; background:#effafa;">
+
+    <h2 style="color:#087f8c; font-size:30px;">
+        Meet Our Doctors
+    </h2>
+
+    <p>Our sample profiles feature fictional doctors.</p>
+
+    <div class="cards" style="display:grid; grid-template-columns:repeat(3,1fr); gap:25px; margin-top:30px;">
+
+        <div style="background:white; padding:20px; border-radius:10px; box-shadow:0 3px 10px #ccc;">
+            <img src="https://images.unsplash.com/photo-1612349317150-e413f6a5b16d?w=400"
+            alt="Sample male doctor"
+            style="width:140px; height:140px; border-radius:50%; object-fit:cover;">
+
+            <h3 style="color:#087f8c;">Dr. Arjun Kumar</h3>
+            <p>Cardiologist</p>
+            <p>Heart Health</p>
+        </div>
+
+        <div style="background:white; padding:20px; border-radius:10px; box-shadow:0 3px 10px #ccc;">
+            <img src="https://images.unsplash.com/photo-1559839734-2b71ea197ec2?w=400"
+            alt="Sample female doctor"
+            style="width:140px; height:140px; border-radius:50%; object-fit:cover;">
+
+            <h3 style="color:#087f8c;">Dr. Priya Sharma</h3>
+            <p>Pediatrician</p>
+            <p>Child Healthcare</p>
+        </div>
+
+        <div style="background:white; padding:20px; border-radius:10px; box-shadow:0 3px 10px #ccc;">
+            <img src="https://images.unsplash.com/photo-1622253692010-333f2da6031d?w=400"
+            alt="Sample male doctor"
+            style="width:140px; height:140px; border-radius:50%; object-fit:cover;">
+
+            <h3 style="color:#087f8c;">Dr. Rahul Verma</h3>
+            <p>Dentist</p>
+            <p>Dental Care</p>
+        </div>
+
+    </div>
+</section>
+
+<!-- APPOINTMENT SECTION -->
+<section id="appointment" style="padding:55px 8%; text-align:center;">
+
+    <h2 style="color:#087f8c; font-size:30px;">
+        Book an Appointment
+    </h2>
+
+    <p>Fill in the form to send an appointment enquiry.</p>
+
+    <div style="max-width:550px; margin:30px auto; background:#effafa; padding:30px; border-radius:10px; box-shadow:0 3px 10px #ccc; text-align:left;">
+
+        <form onsubmit="event.preventDefault(); alert('Your sample appointment enquiry has been submitted!'); this.reset();">
+
+            <label for="name"><b>Full Name</b></label>
+            <input type="text" id="name" placeholder="Enter your name" required
+            style="width:100%; padding:12px; margin:8px 0 18px; border:1px solid #aaa; border-radius:5px; box-sizing:border-box;">
+
+            <label for="phone"><b>Contact Number</b></label>
+            <input type="tel" id="phone" placeholder="Enter 10 digit phone number"
+            pattern="[0-9]{10}" required
+            style="width:100%; padding:12px; margin:8px 0 18px; border:1px solid #aaa; border-radius:5px; box-sizing:border-box;">
+
+            <label for="department"><b>Select Department</b></label>
+            <select id="department" required
+            style="width:100%; padding:12px; margin:8px 0 18px; border:1px solid #aaa; border-radius:5px; box-sizing:border-box;">
+                <option value="">Choose Department</option>
+                <option>Cardiology</option>
+                <option>Dentistry</option>
+                <option>Pediatrics</option>
+                <option>Dermatology</option>
+                <option>General Medicine</option>
+            </select>
+
+            <label for="date"><b>Preferred Date</b></label>
+            <input type="date" id="date" required
+            style="width:100%; padding:12px; margin:8px 0 18px; border:1px solid #aaa; border-radius:5px; box-sizing:border-box;">
+
+            <label for="message"><b>Additional Information</b></label>
+            <textarea id="message" placeholder="Enter your enquiry"
+            style="width:100%; height:90px; padding:12px; margin:8px 0 18px; border:1px solid #aaa; border-radius:5px; box-sizing:border-box;"></textarea>
+
+            <button type="submit"
+            style="width:100%; background:#087f8c; color:white; padding:13px; border:none; border-radius:5px; font-size:16px; cursor:pointer;">
+                Submit Enquiry
+            </button>
+
+        </form>
+    </div>
+
+    <p style="font-size:13px; color:#666;">
+        Note: This is a demonstration form. It does not create a real appointment.
+    </p>
+</section>
+
+<!-- CONTACT SECTION -->
+<section id="contact" style="padding:55px 8%; text-align:center; background:#effafa;">
+
+    <h2 style="color:#087f8c; font-size:30px;">
+        Contact Us
+    </h2>
+
+    <div class="cards" style="display:grid; grid-template-columns:repeat(3,1fr); gap:20px; margin-top:30px;">
+
+        <div style="background:white; padding:25px; border-radius:8px;">
+            <h3 style="color:#087f8c;">📍 Address</h3>
+            <p>HealthCare Plus Hospital</p>
+            <p>Vijayawada, Andhra Pradesh, India</p>
+        </div>
+
+        <div style="background:white; padding:25px; border-radius:8px;">
+            <h3 style="color:#087f8c;">📞 Phone</h3>
+            <p>+91 00000 00000</p>
+            <p>Email: info@example.com</p>
+        </div>
+
+        <div style="background:white; padding:25px; border-radius:8px;">
+            <h3 style="color:#087f8c;">🕒 Operating Hours</h3>
+            <p>Monday – Saturday</p>
+            <p>9:00 AM – 6:00 PM</p>
+            <p>Sunday: Closed</p>
+        </div>
+
+    </div>
+
+    <div style="margin-top:30px; background:#ffe8e8; border:2px solid #d9534f; padding:25px; border-radius:8px;">
+        <h3 style="color:#c0392b;">🚨 Emergency Information</h3>
+        <p>For a medical emergency, contact your local emergency service or visit the nearest emergency department.</p>
+        <p>Sample Hospital Emergency Number: +91 00000 00000</p>
+    </div>
+
+</section>
+
+<!-- FOOTER -->
+<footer style="background:#07545d; color:white; text-align:center; padding:25px;">
+
+    <h3>✚ HealthCare Plus Hospital</h3>
+
+    <p>Quality Healthcare for a Better Tomorrow</p>
+
+    <p>© 2026 HealthCare Plus. Educational Website Project.</p>
+
+</footer>
+
+</body>
+</html>
